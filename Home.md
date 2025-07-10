@@ -15,3 +15,8 @@ This is the official SoulNotes wiki!
 
 #### /likenote <id> - [likenote, ln, sln, lnote]
 > Like a note with the specifyed id
+
+## ℹ️ Requirements
+- **Server**: Spigot, Bukkit, Paper, Purpur,...
+- **Version:**: 1.20+
+- **Java-Version:** 17
